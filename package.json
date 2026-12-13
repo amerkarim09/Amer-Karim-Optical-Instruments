@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-optical-instruments",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
